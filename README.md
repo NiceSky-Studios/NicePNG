@@ -4,7 +4,7 @@ NicePNG is a small native PNGTuber app written in Swift/AppKit. It listens to yo
 between an idle image and a talking image, with a bounce while you speak.
 
 ## Requirements
-- macOS 12 or late
+- macOS 12 or later
 
 ## Using it
 - Right-click the avatar (or press Cmd+,) for Settings.
